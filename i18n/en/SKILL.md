@@ -50,7 +50,7 @@ This is a guide for you, the person interested in Muse Radio. It is not a set of
 
 ## To decide at the first setup
 
-- **Language**, from the nine; the screen and the programme speak it, changeable later in the settings.
+- **Language**, from the nine; the screen and the programme speak it, changeable later in the settings. The chosen screen language is remembered on the server, so going elsewhere and coming back, or reopening, keeps it; changing the screen's language does not change a programme already handed over.
 - **Voice**, a woman's or a man's; if your Muse has been given a gender, a matching voice is the starting point, otherwise a woman's voice. Changeable later.
 - **Place**: where you live, as far as it is known, for weather, traffic, and local news.
 - **Taste**: favourite artists and saved music, for the familiar three tenths.

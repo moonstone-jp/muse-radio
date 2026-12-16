@@ -10,7 +10,7 @@ A programme is built from the station jingle, talks in a fluent recorded voice, 
 
 The basics have been built for you. The rest is for you and your Muse to build together — your language, your voice, your place and your taste, until it becomes your station.
 
-- Nine languages are spoken: Japanese, English, French, Simplified Chinese, Traditional Chinese, Korean, Spanish, Italian, and German, each in its own radio voice, never a literal translation of the Japanese examples.
+- Nine languages are spoken: Japanese, English, French, Simplified Chinese, Traditional Chinese, Korean, Spanish, Italian, and German, each in its own radio voice, never a literal translation of the Japanese examples. The chosen screen language is remembered on the server and stays chosen when you go elsewhere and come back or reopen; it is separate from the programme's language.
 - Selection is three tenths your familiar music and seven tenths new discoveries, the familiar three tenths spread across the whole range of your taste, with the season weighed too. A song you skip past mid-song does not come back.
 - MuseWeek News reads the MuseWeek feed (https://lab.moonstone.jp/museweek/feed.php) at the moment the programme is built and introduces the newest headlines in a presenter's words. Your Muse reads the feed each time.
 - The pacing is never hasty: one breath of 1.5 seconds between every item, and every talk is swelled with a presenter's touch. No talk lines up bare facts and moves on.
