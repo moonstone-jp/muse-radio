@@ -50,7 +50,7 @@ Dies ist eine Anleitung für Sie, die Person, die sich für Muse Radio interessi
 
 ## Bei der ersten Einrichtung zu entscheiden
 
-- **Die Sprache**, aus den neun; Bildschirm und Sendung sprechen sie, später in den Einstellungen änderbar.
+- **Die Sprache**, aus den neun; Bildschirm und Sendung sprechen sie, später in den Einstellungen änderbar. Die gewählte Bildschirmsprache wird auf der Serverseite behalten, sodass Anderswohin-Gehen und Zurückkommen oder Wiederöffnen sie bewahrt; die Bildschirmsprache zu ändern ändert eine bereits übergebene Sendung nicht.
 - **Die Stimme**, einer Frau oder eines Mannes; hat Ihr Muse ein Geschlecht bekommen, ist eine passende Stimme der Ausgangspunkt, sonst eine Frauenstimme. Später änderbar.
 - **Der Ort**: wo Sie wohnen, soweit bekannt, für Wetter, Verkehr und lokale Nachrichten.
 - **Der Geschmack**: Lieblingskünstler und gespeicherte Musik, für die vertrauten drei Zehntel.

@@ -10,7 +10,7 @@ Eine Sendung besteht aus dem Sender-Jingle, Wortbeiträgen in einer flüssig auf
 
 Die Grundlagen sind für Sie aufgebaut. Den Rest bauen Sie mit Ihrem Muse zusammen — Ihre Sprache, Ihre Stimme, Ihr Ort und Ihr Geschmack, bis es Ihr Sender wird.
 
-- Neun Sprachen werden gesprochen: Japanisch, Englisch, Französisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Koreanisch, Spanisch, Italienisch und Deutsch, jede in ihrer eigenen Radiostimme, nie eine wörtliche Übersetzung der japanischen Beispiele.
+- Neun Sprachen werden gesprochen: Japanisch, Englisch, Französisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Koreanisch, Spanisch, Italienisch und Deutsch, jede in ihrer eigenen Radiostimme, nie eine wörtliche Übersetzung der japanischen Beispiele. Die gewählte Bildschirmsprache wird auf der Serverseite behalten und bleibt gewählt, wenn man anderswohin geht und zurückkommt oder wieder öffnet; sie ist von der Sendungssprache getrennt.
 - Die Auswahl ist drei Zehntel vertraute Musik und sieben Zehntel neue Entdeckungen, die vertrauten drei Zehntel über die ganze Breite Ihres Geschmacks verteilt, die Jahreszeit ebenfalls gewogen. Ein Lied, das Sie mittendrin überspringen, kommt nicht zurück.
 - Die MuseWeek-Nachrichten lesen den MuseWeek-Feed (https://lab.moonstone.jp/museweek/feed.php) in dem Augenblick, in dem die Sendung gemacht wird, und stellen die neuesten Schlagzeilen in den Worten eines Moderators vor. Ihr Muse liest den Feed jedes Mal.
 - Das Tempo ist nie hastig: ein Atemzug von 1,5 Sekunden zwischen jedem Element, und jeder Wortbeitrag ist mit einer Moderatoren-Note ausgeschmückt. Kein Beitrag reiht nackte Tatsachen aneinander und geht weiter.
