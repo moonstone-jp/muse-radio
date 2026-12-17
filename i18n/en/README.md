@@ -45,7 +45,7 @@ This package is distributed in the Agent Skills form, a set with `SKILL.md` as i
 |---|---|
 | `SKILL.md` | The human entrance: the guide and the rules |
 | `docs/SPEC.md` | The specification in this language, written as the finished form, with the scaling rule and this language's chapter |
-| `docs/reference/` (package root) | Reference screens, phone and wide |
+| `docs/reference/` (package root) | Reference screens (phone, wide, playback, rundown, request, settings) |
 | `docs/updates/` (package root) | A document for each version's update, in its complete current form |
 | `version.json` | The current version |
 | `CHANGELOG.md` | The record of changes |

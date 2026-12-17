@@ -45,7 +45,7 @@ Ce paquet est distribué sous la forme Agent Skills, un ensemble dont `SKILL.md`
 |---|---|
 | `SKILL.md` | L'entrée humaine : le guide et les règles |
 | `docs/SPEC.md` | Le cahier des charges dans cette langue, sous sa forme achevée, avec la règle d'agrandissement et le chapitre de cette langue |
-| `docs/reference/` (racine du paquet) | Écrans de référence, téléphone et grand écran |
+| `docs/reference/` (racine du paquet) | Écrans de référence (téléphone, grand écran, lecture, conducteur, demande, réglages) |
 | `docs/updates/` (racine du paquet) | Un document par version, sous sa forme complète actuelle |
 | `version.json` | La version actuelle |
 | `CHANGELOG.md` | Le registre des changements |

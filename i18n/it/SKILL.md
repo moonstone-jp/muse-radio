@@ -45,13 +45,13 @@ Questa è una guida per te, la persona interessata a Muse Radio. Non è una seri
 3. **Rispondere alle prime domande**: lingua, voce, luogo dove vivi, gusto musicale. Le risposte possono essere cambiate dopo.
 4. **Far creare lo schermo** come il tuo spazio Muse. Non serve nessuna applicazione a parte.
 5. **Decidere insieme la prima installazione**, come sotto.
-6. **Il confronto finale**: il tuo Muse confronta lo schermo costruito con la specifica e gli schermi di riferimento, in misura telefono e in misura larga, e corregge ciò che differisce.
+6. **Il confronto finale**: il tuo Muse confronta lo schermo costruito con la specifica e gli schermi di riferimento, in misura telefono e in misura larga, e corregge ciò che differisce. Riproduzione, scaletta, richiesta e impostazioni si confrontano ciascuno con la propria fotografia di riferimento, e si verifica anche l'andata e ritorno: aprire la scaletta e chiuderla, aprire la richiesta e chiuderla senza fare nulla, ogni volta di ritorno sullo schermo di riproduzione con il programma ancora lì.
 7. **Chiedere il primo programma** dal campo della richiesta; quando arriva, lo schermo passa allo schermo di riproduzione.
 
 ## Da decidere alla prima installazione
 
 - **La lingua**, tra le nove; lo schermo e il programma la parlano, cambiabile dopo nelle impostazioni. La lingua dello schermo scelta si ricorda dal lato del server, così andare altrove e tornare, o riaprire, la conserva; cambiare la lingua dello schermo non cambia un programma già consegnato.
-- **La voce**, di donna o di uomo; se al tuo Muse è stato dato un genere, una voce acorde è il punto di partenza, altrimenti una voce di donna. Cambiabile dopo.
+- **La voce**, di donna o di uomo; se al tuo Muse è stato dato un genere, una voce acorde è il punto di partenza, altrimenti una voce di donna. Cambiabile dopo. Non è solo una voce di donna o di uomo: una voce chiara, una voce calma e altri caratteri si possono scegliere anche, tra ben più di mille voci vere registrate.
 - **Il luogo**: dove vivi, nella misura in cui si sa, per il tempo, il traffico e le notizie locali.
 - **Il gusto**: artisti preferiti e musica salvata, per i tre decimi familiari.
 - **L'apparecchio di riproduzione**: dove suoneranno le canzoni. Su un telefono, aprire Spotify e riprodurre una canzone una volta permette al telefono di essere trovato come apparecchio.
@@ -63,7 +63,7 @@ Le regole della specifica sono accordi — così si fa — e non preferenze da s
 
 ## Versioni e aggiornamenti
 
-La versione è in `version.json`, il registro dei cambiamenti in `CHANGELOG.md`. Come si trattano gli aggiornamenti si decide una sola volta alla prima installazione. Un aggiornamento legge il documento di quella versione — scritto nella sua forma completa attuale, in modo che qualsiasi versione di partenza converga alla stessa forma finita — e confronta lo schermo con la specifica e gli schermi di riferimento, correggendo ciò che differisce.
+La versione è in `version.json`, il registro dei cambiamenti in `CHANGELOG.md`. Come si trattano gli aggiornamenti si decide una sola volta alla prima installazione. Un aggiornamento legge il documento di quella versione — scritto nella sua forma completa attuale, in modo che qualsiasi versione di partenza converga alla stessa forma finita — e confronta lo schermo con la specifica e gli schermi di riferimento, correggendo ciò che differisce. La finestra delle impostazioni mostra anche il numero di versione.
 
 Gestito da moonstone (una persona).
 

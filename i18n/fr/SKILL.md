@@ -45,13 +45,13 @@ Ceci est un guide pour vous, la personne intéressée par Muse Radio. Ce n'est p
 3. **Répondre aux premières questions** : langue, voix, lieu de vie, goûts musicaux. Les réponses peuvent changer plus tard.
 4. **Faire créer l'écran** comme votre espace Muse. Aucune application séparée n'est nécessaire.
 5. **Décider ensemble la première installation**, comme ci-dessous.
-6. **La comparaison finale** : votre Muse compare l'écran construit au cahier des charges et aux écrans de référence, en taille téléphone et en grande taille, et corrige ce qui diffère.
+6. **La comparaison finale** : votre Muse compare l'écran construit au cahier des charges et aux écrans de référence, en taille téléphone et en grande taille, et corrige ce qui diffère. La lecture, le conducteur, la demande et les réglages sont chacun comparés à leur photographie de référence, et l'aller-retour est vérifié aussi : ouvrir le conducteur et le fermer, ouvrir la demande et la fermer sans rien faire, chaque fois de retour sur l'écran de lecture avec l'émission toujours là.
 7. **Demander la première émission** depuis le champ de demande ; quand elle arrive, l'écran passe à l'écran de lecture.
 
 ## À décider à la première installation
 
 - **La langue**, parmi les neuf ; l'écran et l'émission la parlent, modifiable plus tard dans les réglages. La langue d'écran choisie se retient du côté serveur, donc aller ailleurs et revenir, ou rouvrir, la conserve ; changer la langue de l'écran ne change pas une émission déjà remise.
-- **La voix**, de femme ou d'homme ; si votre Muse a reçu un genre, une voix assortie est le point de départ, sinon une voix de femme. Modifiable plus tard.
+- **La voix**, de femme ou d'homme ; si votre Muse a reçu un genre, une voix assortie est le point de départ, sinon une voix de femme. Modifiable plus tard. Ce n'est pas seulement une voix de femme ou d'homme : une voix claire, une voix calme et d'autres caractères se choisissent aussi, parmi bien plus de mille vraies voix enregistrées.
 - **Le lieu** : où vous vivez, dans la mesure où c'est connu, pour la météo, le trafic et les nouvelles locales.
 - **Les goûts** : artistes préférés et musique sauvegardée, pour les trois dixièmes familiers.
 - **L'appareil de lecture** : là où les chansons sonneront. Sur un téléphone, ouvrir Spotify et jouer une chanson une fois permet au téléphone d'être trouvé comme appareil.
@@ -63,7 +63,7 @@ Les règles du cahier des charges sont des accords — c'est ainsi que cela se f
 
 ## Versions et mises à jour
 
-La version est dans `version.json`, le registre des changements dans `CHANGELOG.md`. Le traitement des mises à jour se décide une seule fois à la première installation. Une mise à jour lit le document de cette version — écrit sous sa forme complète actuelle, si bien que toute version de départ converge vers la même forme achevée — et compare l'écran au cahier des charges et aux écrans de référence, en corrigeant ce qui diffère.
+La version est dans `version.json`, le registre des changements dans `CHANGELOG.md`. Le traitement des mises à jour se décide une seule fois à la première installation. Une mise à jour lit le document de cette version — écrit sous sa forme complète actuelle, si bien que toute version de départ converge vers la même forme achevée — et compare l'écran au cahier des charges et aux écrans de référence, en corrigeant ce qui diffère. La fenêtre des réglages montre aussi le numéro de version.
 
 Produit par moonstone (un particulier).
 

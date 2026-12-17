@@ -45,13 +45,13 @@ This is a guide for you, the person interested in Muse Radio. It is not a set of
 3. **Answer the first questions**: language, voice, where you live, your taste in music. The answers can be changed later.
 4. **Have the screen made** as your Muse Space. No separate app is needed.
 5. **Decide the first setup together**, as below.
-6. **The finishing comparison**: your Muse compares the built screen against the specification and the reference screens, at phone size and wide size, and fixes what differs.
+6. **The finishing comparison**: your Muse compares the built screen against the specification and the reference screens, at phone size and wide size, and fixes what differs. Playback, running order, request, and settings are each compared against their reference photograph, and the round trip is checked too: open the running order and close it, open the request and close it doing nothing, each time back on the playback screen with the programme still there.
 7. **Ask for the first programme** from the request field; when it arrives, the screen switches to the playback screen.
 
 ## To decide at the first setup
 
 - **Language**, from the nine; the screen and the programme speak it, changeable later in the settings. The chosen screen language is remembered on the server, so going elsewhere and coming back, or reopening, keeps it; changing the screen's language does not change a programme already handed over.
-- **Voice**, a woman's or a man's; if your Muse has been given a gender, a matching voice is the starting point, otherwise a woman's voice. Changeable later.
+- **Voice**, a woman's or a man's; if your Muse has been given a gender, a matching voice is the starting point, otherwise a woman's voice. Changeable later. It is not only a woman's or a man's voice: a bright voice, a calm voice, and other characters can be chosen too, from well over a thousand real recorded voices.
 - **Place**: where you live, as far as it is known, for weather, traffic, and local news.
 - **Taste**: favourite artists and saved music, for the familiar three tenths.
 - **Playback device**: where songs will sound. On a phone, opening Spotify and playing a song once lets the phone be found as the device.
@@ -63,7 +63,7 @@ The rules in the specification are agreements — this is how it is done — not
 
 ## Versions and updates
 
-The version is in `version.json`, the record of changes in `CHANGELOG.md`. How updates are handled is decided once at the first setup. An update reads that version's update document — written in the complete current form, so any starting version converges to the same finished form — and compares the screen against the specification and reference screens, fixing what differs.
+The version is in `version.json`, the record of changes in `CHANGELOG.md`. How updates are handled is decided once at the first setup. An update reads that version's update document — written in the complete current form, so any starting version converges to the same finished form — and compares the screen against the specification and reference screens, fixing what differs. The settings window also shows the version number.
 
 Run by moonstone (an individual).
 

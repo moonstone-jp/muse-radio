@@ -45,7 +45,7 @@ Dieses Paket wird in der Form der Agent Skills verteilt, ein Satz mit `SKILL.md`
 |---|---|
 | `SKILL.md` | Der menschliche Eingang: die Anleitung und die Regeln |
 | `docs/SPEC.md` | Das Pflichtenheft in dieser Sprache, in der fertigen Form, mit der Vergrößerungsregel und dem Kapitel dieser Sprache |
-| `docs/reference/` (Paketwurzel) | Referenzbildschirme, Telefon und breit |
+| `docs/reference/` (Paketwurzel) | Referenzbildschirme (Telefon, breit, Wiedergabe, Ablaufplan, Wunsch, Einstellungen) |
 | `docs/updates/` (Paketwurzel) | Ein Dokument für die Aktualisierung jeder Version, in ihrer vollständigen heutigen Form |
 | `version.json` | Die heutige Version |
 | `CHANGELOG.md` | Die Aufzeichnung der Änderungen |

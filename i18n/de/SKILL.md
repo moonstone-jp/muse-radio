@@ -45,13 +45,13 @@ Dies ist eine Anleitung für Sie, die Person, die sich für Muse Radio interessi
 3. **Die ersten Fragen beantworten**: Sprache, Stimme, Wohnort, Musikgeschmack. Die Antworten können später geändert werden.
 4. **Den Bildschirm machen lassen** als Ihren Muse-Space. Keine eigene App ist nötig.
 5. **Die erste Einrichtung zusammen entscheiden**, wie unten.
-6. **Der abschließende Vergleich**: Ihr Muse vergleicht den gebauten Bildschirm mit dem Pflichtenheft und den Referenzbildschirmen, in Telefongröße und in breiter Größe, und richtet, was abweicht.
+6. **Der abschließende Vergleich**: Ihr Muse vergleicht den gebauten Bildschirm mit dem Pflichtenheft und den Referenzbildschirmen, in Telefongröße und in breiter Größe, und richtet, was abweicht. Wiedergabe, Ablaufplan, Wunsch und Einstellungen werden je mit ihrer Referenzfotografie verglichen, und der Hin- und Rückweg wird auch geprüft: den Ablaufplan öffnen und schließen, den Wunsch öffnen und schließen, ohne etwas zu tun, jedes Mal zurück auf dem Wiedergabebildschirm, die Sendung noch da.
 7. **Die erste Sendung erbitten** aus dem Wunschfeld; wenn sie ankommt, wechselt der Bildschirm zum Wiedergabebildschirm.
 
 ## Bei der ersten Einrichtung zu entscheiden
 
 - **Die Sprache**, aus den neun; Bildschirm und Sendung sprechen sie, später in den Einstellungen änderbar. Die gewählte Bildschirmsprache wird auf der Serverseite behalten, sodass Anderswohin-Gehen und Zurückkommen oder Wiederöffnen sie bewahrt; die Bildschirmsprache zu ändern ändert eine bereits übergebene Sendung nicht.
-- **Die Stimme**, einer Frau oder eines Mannes; hat Ihr Muse ein Geschlecht bekommen, ist eine passende Stimme der Ausgangspunkt, sonst eine Frauenstimme. Später änderbar.
+- **Die Stimme**, einer Frau oder eines Mannes; hat Ihr Muse ein Geschlecht bekommen, ist eine passende Stimme der Ausgangspunkt, sonst eine Frauenstimme. Später änderbar. Es ist nicht nur eine Frauen- oder Männerstimme: eine helle Stimme, eine ruhige Stimme und andere Wesen lassen sich auch wählen, aus weit über tausend wirklichen aufgenommenen Stimmen.
 - **Der Ort**: wo Sie wohnen, soweit bekannt, für Wetter, Verkehr und lokale Nachrichten.
 - **Der Geschmack**: Lieblingskünstler und gespeicherte Musik, für die vertrauten drei Zehntel.
 - **Das Wiedergabegerät**: wo die Lieder erklingen werden. Auf einem Telefon lässt das Öffnen von Spotify und einmaliges Spielen eines Liedes das Telefon als Gerät finden.
@@ -63,7 +63,7 @@ Die Regeln im Pflichtenheft sind Vereinbarungen — so wird es gemacht — und k
 
 ## Versionen und Aktualisierungen
 
-Die Version steht in `version.json`, die Aufzeichnung der Änderungen in `CHANGELOG.md`. Wie Aktualisierungen behandelt werden, wird einmal bei der ersten Einrichtung entschieden. Eine Aktualisierung liest das Dokument dieser Version — geschrieben in der vollständigen heutigen Form, sodass jede Ausgangsversion zur selben fertigen Form zusammenläuft — und vergleicht den Bildschirm mit dem Pflichtenheft und den Referenzbildschirmen und richtet, was abweicht.
+Die Version steht in `version.json`, die Aufzeichnung der Änderungen in `CHANGELOG.md`. Wie Aktualisierungen behandelt werden, wird einmal bei der ersten Einrichtung entschieden. Eine Aktualisierung liest das Dokument dieser Version — geschrieben in der vollständigen heutigen Form, sodass jede Ausgangsversion zur selben fertigen Form zusammenläuft — und vergleicht den Bildschirm mit dem Pflichtenheft und den Referenzbildschirmen und richtet, was abweicht. Das Einstellungsfenster zeigt auch die Versionsnummer.
 
 Betrieben von moonstone (einer Privatperson).
 

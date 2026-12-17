@@ -45,7 +45,7 @@ Questo pacchetto viene distribuito nella forma Agent Skills, un insieme con `SKI
 |---|---|
 | `SKILL.md` | L'ingresso umano: la guida e le regole |
 | `docs/SPEC.md` | La specifica in questa lingua, nella sua forma finita, con la regola di ingrandimento e il capitolo di questa lingua |
-| `docs/reference/` (radice del pacchetto) | Schermi di riferimento, telefono e largo |
+| `docs/reference/` (radice del pacchetto) | Schermi di riferimento (telefono, largo, riproduzione, scaletta, richiesta, impostazioni) |
 | `docs/updates/` (radice del pacchetto) | Un documento per l'aggiornamento di ogni versione, nella sua forma completa attuale |
 | `version.json` | La versione attuale |
 | `CHANGELOG.md` | Il registro dei cambiamenti |
